@@ -1,0 +1,13 @@
+<input class="border" type="text" (input)="onInput($event)" />
+
+<div class="flex gap-2 flex-wrap">
+  @for(user of filterUser(); track user.id) {
+
+  <div class="border p-4 mb-4">
+    <p>Name: {{ user.name }}</p>
+    <p>Email: {{ user.email }}</p>
+    <p>Usernamer:{{ user.username }}</p>
+  </div>
+
+  }
+</div>
